@@ -17,9 +17,9 @@ Set of goals/milestones for the next 6 months/1 year. What are the programming m
 - initial user workflow of the andromedai.com website for students and teachers
 - become comfortable in Ruby on Rails (Quinn)
 - MARK 0: barebones, essentials
-- Database architecture design
-- User authentication/authorization system
-- Get feedback from minimum 10
+  - Database architecture design
+  - User authentication/authorization system
+  - Get feedback from minimum 10
 - MARK I: MVP
 
 # Long Term Goals
