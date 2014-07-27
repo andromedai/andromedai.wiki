@@ -19,6 +19,8 @@ Set of goals/milestones for the next 6 months/1 year. What are the programming m
 - MARK 0: barebones, essentials
   - Database architecture design
   - User authentication/authorization system
+  - Content creation
+  - Lab status/info page
   - Get feedback from minimum 10
 - MARK I: MVP
 
