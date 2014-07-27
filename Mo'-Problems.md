@@ -1,5 +1,3 @@
-Welcome! Feel free to edit anything on the wiki by clicking the `Edit` button on the top right of your screen after you have made a [Github account](https://github.com). 
-
 # More problems with education:
 ###### Please read through the main [README.md](https://github.com/andromedai/andromedai.com) first. Thanks!
 
