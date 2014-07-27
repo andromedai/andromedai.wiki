@@ -18,12 +18,38 @@
 
 ## Lab Listing
 - Name of the lab
-- People to minimum requirement
-- Class available right now!
-- 
+- Number of people signed up (number till minimum)
+- Name of instructors
+
+## Lab Event
+- Lab picture
+- Instructor(s)
+- Location
+- Time
+- Duration
+- Material needed
+- Call to action
+  - Read the Pre-lab
+  - Go to the Lab!
+
+## Lab signup
+- Credit card/payment
+- Venmo?
+- Paypall?
+- Cash first?
 
 ## Pre-Lab
 - What is it? What does the tool do?
 - History of tool
 - Why should you learn it?
 - Jargon for the technology
+- How to install
+
+## Lab
+- Everyone can see
+- Only teachers can edit
+- Lab instructions
+
+## Lab-review
+- Survey for lab overall
+- Instructor grade
