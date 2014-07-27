@@ -16,6 +16,7 @@ Set of goals/milestones for the next 6 months/1 year. What are the programming m
 - logo 
 - initial user workflow of the andromedai.com website for students and teachers
 - become comfortable in Ruby on Rails (Quinn)
+- Figure out eCommerce tools
 - MARK 0: barebones, essentials
   - Database architecture design
   - User authentication/authorization system
