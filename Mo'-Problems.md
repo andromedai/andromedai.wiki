@@ -16,10 +16,8 @@ Impact of all the hours you spend studying
 ### Possible Solution
 A week afterward you will have forgotten most of what you learned. So why not have a page on the site that lists current world problems and how they are being currently solved. How will this page be updated? Classes can be associated with problems to motivate students to take certain classes as the whole point of education is to make the world a better place right?
 
-# other ideas that might/might not work
-high school students
-youtube intro video before lab
-text based instructions
-money transparency
-
+# other ideas 
+- involve high school students
+- youtube intro video before lab
+- text based instructions for main lab
 - page on website to say how all of the money is being spent...
