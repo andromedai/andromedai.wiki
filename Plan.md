@@ -18,6 +18,7 @@ Set of goals/milestones for the next 6 months/1 year. What are the programming m
 - become comfortable in Ruby on Rails (Quinn)
 - Figure out eCommerce tools
 - MARK 0: barebones, essentials
+  - Site flow, and basic UX
   - Database architecture design
   - User authentication/authorization system
   - Content creation
