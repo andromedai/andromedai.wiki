@@ -25,6 +25,7 @@ Set of goals/milestones for the next 6 months/1 year. What are the programming m
 - [ ] Content creation
 - [ ] Lab status/info page
 - [ ] Get feedback from minimum 10
+
 - MARK I: MVP
 
 # Long Term Goals
