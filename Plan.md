@@ -14,19 +14,7 @@ To create a self sustaining community of people who are both students and teache
 
 Set of goals/milestones for the next 6 months/1 year. What are the programming milestones? What are the community milestones?
 
-- MARK 0: barebones, essentials
-- [ ] logo
-- [ ] initial user workflow of the andromedai.com website for students and teachers
-- [ ] become comfortable in Ruby on Rails (Quinn)
-- [ ] Figure out eCommerce tools
-- [ ] Site flow, and basic UX
-- [ ] Database architecture design
-- [ ] User authentication/authorization system
-- [ ] Content creation
-- [ ] Lab status/info page
-- [ ] Get feedback from minimum 10
-
-- MARK I: MVP
+Moved to milestones page [here](https://github.com/andromedai/andromedai/milestones)
 
 # Long Term Goals
 
