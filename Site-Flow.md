@@ -29,8 +29,9 @@
 - Duration
 - Material needed
 - Call to action
-  - Read the Pre-lab
-  - Go to the Lab!
+- Sign up for lab
+- Read the Pre-lab
+- Go to the Lab!
 
 ## Lab signup
 - Credit card/payment
