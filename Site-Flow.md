@@ -38,6 +38,7 @@
 - Venmo?
 - Paypall?
 - Cash first?
+- Stripe?
 
 ## Pre-Lab
 - What is it? What does the tool do?
