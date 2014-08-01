@@ -55,7 +55,3 @@
 ## Lab-review
 - Survey for lab overall
 - Instructor grade
-
-[MARK 0 Image Part 1](https://drive.google.com/file/d/0B0XkO0WuCozjLTZqbnFFVi1lbThxMjdJYmw0MDZZei1DQUg0/edit?usp=sharing)
-
-[MARK 0 Image Part 2](https://drive.google.com/file/d/0B0XkO0WuCozjR3JNUEhOXzVMcjFyZW9QeVAybTdNVHEtSVcw/edit?usp=sharing)
