@@ -20,3 +20,4 @@ Moved to milestones page [here](https://github.com/andromedai/andromedai/milesto
 
 [Good software takes 10 years](http://www.joelonsoftware.com/articles/fog0000000017.html), what are the goals for 5/10 years from now? Possible extensions? What target audience might not be immediately reachable, but may be reachable in the future? Think big, think long!
 
+Replace the current overpriced, inefficient, test and grade driven college technical education system.
