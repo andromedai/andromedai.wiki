@@ -16,6 +16,14 @@ Impact of all the hours you spend studying
 ### Possible Solution
 A week afterward you will have forgotten most of what you learned. So why not have a page on the site that lists current world problems and how they are being currently solved. How will this page be updated? Classes can be associated with problems to motivate students to take certain classes as the whole point of education is to make the world a better place right?
 
+## Problem 7: Experience teachers suck
+This is very counter intuitive but the idea is that an incredibly experience teacher will have a harder
+time explaining a concept to a unfamiliar student than a student that understood it a few minutes ago.
+
+### Possible Solution
+Some precedence is given to newer TAs (good communication skills) when an algorithm is used to assign TA's
+to specific labs.
+
 # other ideas 
 - involve high school students
 - page on website to say how all of the money is being spent...
