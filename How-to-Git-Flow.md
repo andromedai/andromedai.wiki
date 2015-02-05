@@ -1,8 +1,4 @@
-Git flow is a technique to work on Git branches so that there are less merge conflicts!
-
-Original paper on how to use Git Flow [here](http://nvie.com/posts/a-successful-git-branching-model/)
-
-Below we have a simplified version of how to use Git flow:
+Git flow is a technique to work on Git branches so that there are less merge conflicts! Original paper on how to use Git Flow [here](http://nvie.com/posts/a-successful-git-branching-model/). Below we have a simplified version of how to use Git flow:
 
 git branches for andromedai:
 - `master` = only have releases that are working with all tests passing
