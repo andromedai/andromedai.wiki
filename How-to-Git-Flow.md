@@ -5,7 +5,7 @@ git branches for andromedai:
 - `develop` = most up to date with the most recent commits from each finished feature branch
   + `feature-issue_number `
      - creating a new feature branch = `git checkout -b feature-issue_number develop`
-     - push the first time with -u = `git push -u origin feature-issue_number
+     - push the first time with -u = `git push -u origin feature-issue_number`
      - implement your feature :) You will spend most of your time here...
      - make commits and push to your feature branch frequently
      - type the following when you are done committing to your feature branch =
