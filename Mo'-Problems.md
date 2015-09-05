@@ -1,7 +1,16 @@
 # More problems with education:
 ###### Please read through the main [README.md](https://github.com/andromedai/andromedai.com) first. Thanks!
 
+## Problem 8: Schools don't teach how to live life better
+Guest lectures on how they live life with Q & A session afterward. Post record to YouTube channel. 
+
+### Possible Solution
+Group of 24/7 talk therapists available for any andromedai student for free(how to make this possiable?). Medication that we do not fully understand will not be used for now. 
+
+## Problem 9: How are teachers paid?
+
+### Possible Solution
+Page on website dedicated to be clear on how all money is being spent. How much operations cost, how much each developer and teacher is paid, etc. 
+
 # other ideas 
-- involve high school students
-- page on website to say how all of the money is being spent...
 - rethink how research and research funding should work from the ground up.
