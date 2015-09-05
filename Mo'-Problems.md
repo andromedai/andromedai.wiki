@@ -2,7 +2,8 @@
 ###### Please read through the main [README.md](https://github.com/andromedai/andromedai.com) first. Thanks!
 
 ## Problem 8: Schools don't teach how to live life better
-Guest lectures on how they live life with Q & A session afterward. Post record to YouTube channel. 
+Guest lectures on how they live life with Q & A session afterward. Post record to YouTube channel @ 
+https://www.youtube.com/channel/UCJdJTqL4XuLSJsK_c5A4Qkg
 
 ### Possible Solution
 Group of 24/7 talk therapists available for any andromedai student for free(how to make this possiable?). Medication that we do not fully understand will not be used for now. 
