@@ -14,3 +14,6 @@ Page on website dedicated to be clear on how all money is being spent. How much 
 
 # other ideas 
 - rethink how research and research funding should work from the ground up.
+- peer code review
+- looking at good code
+- non-technical inspirational talks
