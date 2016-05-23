@@ -12,6 +12,11 @@ Group of 24/7 talk therapists available for any andromedai student for free(how 
 ### Possible Solution
 Page on website dedicated to be clear on how all money is being spent. How much operations cost, how much each developer and teacher is paid, etc. 
 
+## Problem 10: Students are not motivated to try new things
+
+### Possible Solution
+Offer free classes on new topics for the students to try when you see them not enjoying their current classes. 
+
 # other ideas 
 - rethink how research and research funding should work from the ground up.
 - peer code review
