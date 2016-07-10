@@ -17,6 +17,14 @@ Page on website dedicated to be clear on how all money is being spent. How much 
 ### Possible Solution
 Offer free classes on new topics for the students to try when you see them not enjoying their current classes. 
 
+## Problem 11: Teachers tell students that plagiarism is a bad thing in the beginning. 
+
+### Possible Solution
+When you are first learning something plagiarism is how you learn. All the great artists like Da Vinci, Michelangelo all copied other great artists work for years before they created their own artwork. This rule of learning applies to NOT just art. After you have plagiarized and mastered the basics then you can develop your own voice and create "original" pieces of work and art. Original is in quotes because everything is technically a remix of other stuff. 
+
+### Possible Solution
+Offer free classes on new topics for the students to try when you see them not enjoying their current classes. 
+
 # other ideas 
 - rethink how research and research funding should work from the ground up.
 - peer code review
